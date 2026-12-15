@@ -3,8 +3,10 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
+    '.github/workflows/actions-lock.yml':
+        - 'actions/checkout@v7.0.1'
     '.github/workflows/auto-assign-pr.yml':
-        - 'toshimaru/auto-author-assign@v2.1.1'
+        - 'actions/github-script@v9.0.0'
     '.github/workflows/codeql-analysis.yml':
         - 'actions/checkout@v4.4.0'
         - 'github/codeql-action@v3.39.4'
@@ -29,6 +31,16 @@ dependencies:
         commit: 'sha1-11d5960a326750d5838078e36cf38b85af677262'
         owner_id: 44036562
         repo_id: 197814629
+    'actions/checkout@v7.0.1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
+        owner_id: 44036562
+        repo_id: 197814629
+    'actions/github-script@v9.0.0':
+        ref: 'v9.0.0'
+        commit: 'sha1-3a2844b7e9c422d3c10d287c895573f7108da1b3'
+        owner_id: 44036562
+        repo_id: 205262760
     'actions/labeler@v5.0.0':
         ref: 'v5.0.0'
         commit: 'sha1-8558fd74291d67161a8a78ce36a881fa63b766a9'
@@ -54,8 +66,3 @@ dependencies:
         commit: 'sha1-7e8dda5d5ae3087670f9094b9724a9a091fc3ba1'
         owner_id: 17570430
         repo_id: 514211267
-    'toshimaru/auto-author-assign@v2.1.1':
-        ref: 'v2.1.1'
-        commit: 'sha1-16f0022cf3d7970c106d8d1105f75a1165edb516'
-        owner_id: 803398
-        repo_id: 255515795
